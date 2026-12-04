@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e483-oel-invented-macro-2026-11-30": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e483-oel-invented-macro-2026-11-30/",
+   "decision_id": "fd_cc1803e53f874626ab545051",
+   "ip_flagged": 0,
+   "merkle_root": "40950ecf1f17749b139b4944bf686fe9d7802bd925e15cf93fa70e24b5243c5a",
+   "seal_label": "OMEGA-000001019",
+   "seal_number": 1019,
+   "sealed_at": "2026-11-30T12:15:31Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_oel3_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}
